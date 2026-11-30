@@ -6813,10 +6813,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "8da56c96-67fb-4bcc-9227-1685f2b83e46")
 		(property "Reference" "C1"
 			(at 57.15 55.88 0)
