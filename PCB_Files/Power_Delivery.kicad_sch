@@ -3014,7 +3014,7 @@
 		)
 		(uuid "bd6ff7a5-d4e8-4a87-9f73-a007d38dd208")
 	)
-	(text "16v,\n\nRMS current rating above 1.72A"
+	(text "RMS current rating above 1.72A"
 		(exclude_from_sim no)
 		(at 149.86 66.04 0)
 		(effects
@@ -3094,6 +3094,12 @@
 		(uuid "32cb0301-7f0b-4c7c-b9e9-19a905511740")
 	)
 	(junction
+		(at 35.56 54.102)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36194d1a-993d-47dc-8bed-09a294578a24")
+	)
+	(junction
 		(at 77.47 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3134,12 +3140,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a5be6e7b-a18e-4114-a74e-3ea368b7e7a6")
-	)
-	(junction
-		(at 35.56 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a5dd37d0-7018-4c58-a009-e92c72343e10")
 	)
 	(junction
 		(at 62.23 123.19)
@@ -3349,6 +3349,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 54.102) (xy 35.56 56.896)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e152eed-0826-4bb2-b55d-e499b5fe3b0f")
+	)
+	(wire
+		(pts
 			(xy 35.56 48.26) (xy 35.56 50.8)
 		)
 		(stroke
@@ -3499,7 +3509,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 66.04) (xy 35.56 71.12)
+			(xy 35.56 67.056) (xy 35.56 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3859,23 +3869,13 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 53.34) (xy 35.56 53.34)
+			(xy 33.02 54.102) (xy 35.56 54.102)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "92cdcb14-0640-4faf-b881-e913e6210138")
-	)
-	(wire
-		(pts
-			(xy 35.56 50.8) (xy 35.56 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "963408a3-0227-4ac6-89ef-ebb57519394d")
 	)
 	(wire
 		(pts
@@ -3909,7 +3909,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 53.34) (xy 35.56 55.88)
+			(xy 35.56 50.8) (xy 35.56 54.102)
 		)
 		(stroke
 			(width 0)
@@ -5662,8 +5662,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65db41d3-923b-4bdb-819d-3c75e55c4f9d")
-		(property "Reference" "SW1"
-			(at 64.77 33.02 0)
+		(property "Reference" "+VBAT_Switch"
+			(at 64.77 32.258 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5674,6 +5674,7 @@
 		)
 		(property "Value" "SW_SPDT"
 			(at 64.77 30.48 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5727,7 +5728,7 @@
 		(instances
 			(project "Sensor_Integration_Board"
 				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/e3d20648-cf59-48a4-a1f4-1454d372f010"
-					(reference "SW1")
+					(reference "+VBAT_Switch")
 					(unit 1)
 				)
 			)
@@ -6296,7 +6297,7 @@
 	)
 	(symbol
 		(lib_id "Custom_Parts:Battery")
-		(at 35.56 60.96 0)
+		(at 35.56 61.976 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6306,7 +6307,8 @@
 		(dnp no)
 		(uuid "81fa96a2-ed26-4bfa-bfdc-5335291fd036")
 		(property "Reference" "BT1"
-			(at 25.4 59.69 0)
+			(at 25.4 60.706 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6317,7 +6319,7 @@
 			)
 		)
 		(property "Value" "Battery"
-			(at 25.4 62.23 0)
+			(at 25.4 63.246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6328,7 +6330,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
-			(at 35.56 59.436 90)
+			(at 35.56 60.452 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6339,7 +6341,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 59.436 90)
+			(at 35.56 60.452 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6350,7 +6352,7 @@
 			)
 		)
 		(property "Description" "Multiple-cell battery"
-			(at 35.56 60.96 0)
+			(at 35.56 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6361,7 +6363,7 @@
 			)
 		)
 		(property "Sim.Device" "V"
-			(at 35.56 60.96 0)
+			(at 35.56 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6372,7 +6374,7 @@
 			)
 		)
 		(property "Sim.Type" "DC"
-			(at 35.56 60.96 0)
+			(at 35.56 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6383,7 +6385,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 35.56 60.96 0)
+			(at 35.56 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6660,7 +6662,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 33.02 53.34 90)
+		(at 33.02 54.102 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6670,7 +6672,7 @@
 		(dnp no)
 		(uuid "89d2f001-9f93-4d0e-91a0-e9abbf64c1d6")
 		(property "Reference" "#FLG01"
-			(at 31.115 53.34 0)
+			(at 31.115 54.102 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6681,7 +6683,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 25.4 53.34 90)
+			(at 25.4 54.102 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6691,7 +6693,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 53.34 0)
+			(at 33.02 54.102 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6702,7 +6704,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 53.34 0)
+			(at 33.02 54.102 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,7 +6715,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 33.02 53.34 0)
+			(at 33.02 54.102 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6824,7 +6826,7 @@
 		(dnp yes)
 		(uuid "8da56c96-67fb-4bcc-9227-1685f2b83e46")
 		(property "Reference" "C1"
-			(at 57.15 55.88 0)
+			(at 57.912 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6834,8 +6836,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470u"
-			(at 57.15 58.42 0)
+		(property "Value" "470u 25V"
+			(at 54.102 61.976 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7061,13 +7063,13 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "9b75d7c4-a84d-4888-9bad-06d0c12f3aef")
 		(property "Reference" "C2"
-			(at 146.05 52.07 0)
+			(at 141.478 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7077,8 +7079,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u"
-			(at 146.05 54.61 0)
+		(property "Value" "22u 25V"
+			(at 144.526 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7088,7 +7090,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 147.6248 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7099,7 +7101,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Tayio_Yuden_1102023_MS_mlcc_all_e.pdf"
 			(at 148.59 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7111,6 +7113,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 148.59 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "TAIYO YUDEN"
+			(at 148.59 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MSAST32MSB7226KPNB25 "
 			(at 148.59 53.34 0)
 			(hide yes)
 			(show_name no)
