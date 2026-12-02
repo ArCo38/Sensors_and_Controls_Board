@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "8702aa38-4f55-42e5-be8d-73965f1ffd78")
 	(paper "A4")
+	(title_block
+		(title "Sensor & Motor Control Board")
+		(date "2026-10-23")
+		(rev "1")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
 			(pin_names
