@@ -727,7 +727,7 @@
           "group_by": false,
           "label": "DATASHEET_URL",
           "name": "DATASHEET_URL",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
