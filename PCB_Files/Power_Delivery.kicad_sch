@@ -7525,7 +7525,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "Footprints:IND_SPM10040T-4R7M"
 			(at 238.76 36.83 0)
 			(hide yes)
 			(show_name no)
