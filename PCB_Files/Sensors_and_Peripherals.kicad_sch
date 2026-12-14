@@ -2351,16 +2351,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 109.22) (xy 102.87 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e93d8a3-4e5f-45e9-8eef-1200ca153101")
-	)
-	(wire
-		(pts
 			(xy 30.48 22.86) (xy 30.48 25.4)
 		)
 		(stroke
@@ -2528,16 +2518,6 @@
 			(type default)
 		)
 		(uuid "509c7ae4-6da5-4ab1-9e19-cd7f3e4f1e80")
-	)
-	(wire
-		(pts
-			(xy 76.2 109.22) (xy 76.2 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "515e4994-e351-41eb-9c04-d8b754fe286d")
 	)
 	(wire
 		(pts
@@ -3287,7 +3267,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0de7a1a0-7046-4735-9df6-096cb792422e")
-		(property "Reference" "H6"
+		(property "Reference" "H3"
 			(at 78.74 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3348,7 +3328,7 @@
 		(instances
 			(project "Sensor_Integration_Board"
 				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
-					(reference "H6")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -3782,7 +3762,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3dfc422a-94d3-43f1-9599-56540185e6e2")
-		(property "Reference" "H5"
+		(property "Reference" "H2"
 			(at 50.8 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3843,7 +3823,7 @@
 		(instances
 			(project "Sensor_Integration_Board"
 				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
-					(reference "H5")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -4256,85 +4236,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 102.87 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5ebfa852-e858-42ff-98c7-66f533e572d6")
-		(property "Reference" "H11"
-			(at 105.41 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PCB_Mounting_Holes"
-			(at 105.41 106.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 102.87 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 102.87 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a4e83f29-9eea-4f30-b29f-aa65004c014a")
-		)
-		(instances
-			(project "Sensor_Integration_Board"
-				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
-					(reference "H11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 147.32 113.03 0)
 		(unit 1)
@@ -4425,7 +4326,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "656302f0-b644-4b7d-a34d-2c09d3c82494")
-		(property "Reference" "H7"
+		(property "Reference" "H4"
 			(at 105.41 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4486,7 +4387,7 @@
 		(instances
 			(project "Sensor_Integration_Board"
 				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
-					(reference "H7")
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -4581,7 +4482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70e56895-9c3e-4ee2-ab99-7299ec7fe8ce")
-		(property "Reference" "H9"
+		(property "Reference" "H6"
 			(at 50.8 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4642,7 +4543,7 @@
 		(instances
 			(project "Sensor_Integration_Board"
 				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
-					(reference "H9")
+					(reference "H6")
 					(unit 1)
 				)
 			)
@@ -5379,85 +5280,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 102.87 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9648edcd-1f72-4466-8d07-58d9bf0f404e")
-		(property "Reference" "#PWR094"
-			(at 102.87 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 102.87 116.205 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 102.87 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "08e19d28-63f6-4de3-a229-6467540c76af")
-		)
-		(instances
-			(project "Sensor_Integration_Board"
-				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
-					(reference "#PWR094")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 191.77 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -5609,85 +5431,6 @@
 			(project "Sensor_Integration_Board"
 				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
 					(reference "#PWR096")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 76.2 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a6a881e1-98c0-41f3-9f13-b4c4a16d2547")
-		(property "Reference" "H10"
-			(at 78.74 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PCB_Mounting_Holes"
-			(at 78.74 106.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 76.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 76.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bc77103b-18eb-4bfa-b80f-0a8da51f64b9")
-		)
-		(instances
-			(project "Sensor_Integration_Board"
-				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
-					(reference "H10")
 					(unit 1)
 				)
 			)
@@ -7063,85 +6806,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e8e97970-dba8-4ed0-8285-7e2cdff2ae92")
-		(property "Reference" "#PWR093"
-			(at 76.2 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 76.2 116.205 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b8f29890-1d88-4275-bc73-cd8855d2d788")
-		)
-		(instances
-			(project "Sensor_Integration_Board"
-				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
-					(reference "#PWR093")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 46.99 21.59 0)
 		(mirror y)
 		(unit 1)
@@ -7311,7 +6975,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6295ace-fb90-49cd-8882-f7ee4a5a30d2")
-		(property "Reference" "H4"
+		(property "Reference" "H1"
 			(at 24.13 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7372,7 +7036,7 @@
 		(instances
 			(project "Sensor_Integration_Board"
 				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
-					(reference "H4")
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -7473,7 +7137,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc93fc22-45d1-461d-940a-89b97efb851a")
-		(property "Reference" "H8"
+		(property "Reference" "H5"
 			(at 24.13 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7534,7 +7198,7 @@
 		(instances
 			(project "Sensor_Integration_Board"
 				(path "/0eab3e03-be91-4947-b3db-b5c169582a4b/b751caa0-ec7d-4f1b-ac01-8d9a54365694"
-					(reference "H8")
+					(reference "H5")
 					(unit 1)
 				)
 			)

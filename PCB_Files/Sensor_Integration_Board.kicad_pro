@@ -490,6 +490,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -843,10 +844,6 @@
       "Root"
     ],
     [
-      "e3d20648-cf59-48a4-a1f4-1454d372f010",
-      "Power_Delivery"
-    ],
-    [
       "98354bc1-1342-4ebb-af53-ef072585a9ed",
       "MicroController - USB - SWD"
     ],
@@ -857,6 +854,10 @@
     [
       "a2ad5281-e4f1-42dc-9117-9489a5cb988a",
       "Motor_Controls"
+    ],
+    [
+      "e3d20648-cf59-48a4-a1f4-1454d372f010",
+      "Power_Delivery"
     ]
   ],
   "text_variables": {},
